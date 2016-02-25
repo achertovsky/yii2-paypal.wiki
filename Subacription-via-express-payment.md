@@ -1,10 +1,11 @@
 subscription express create can accept next values:  
+```
 VALUE NAME   | TYPE              | Default    | Description  
 price        | numeric           | (required) | Any numeric value to assign price  
-`modelId      | int               | null       | If you have no model - set it null`   
+modelId      | int               | null       | If you have no model - set it null   
 period       | int               | 30         | Period of days when money will be charged from account  
-`description  | string            | null       | As default it will be set as price and period in payment page`  
-
+description  | string            | null       | As default it will be set as price and period in payment page  
+```
 
 METHOD 1:
 
