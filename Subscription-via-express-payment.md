@@ -21,8 +21,10 @@ return $this->redirect(Url::toRoute(['/payment/payment/subscription-express-crea
 More secured way is create model previously and redirect to `/payment/payment/subscription-express-create`
 
 ```
-use Yii;
-use achertovsky\paypal\models\PaypalSubscriptionExpress;
+        use Yii;
+        use achertovsky\paypal\models\PaypalSubscriptionExpress;
+
+
         $numericValue = 15;
         //or
         $numericValue = 15.2;
