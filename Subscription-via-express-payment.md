@@ -19,3 +19,23 @@ return $this->redirect(Url::toRoute(['/payment/payment/subscription-express-crea
 ```
 
 More secured way is create model previously and redirect to `/payment/payment/subscription-express-create`
+
+```
+use Yii;
+use achertovsky\paypal\models\PaypalSubscriptionExpress;
+        $numericValue = 15;
+        //or
+        $numericValue = 15.2;
+
+        $subscription = new PaypalSubscriptionExpress();
+        $subscription->setScenario('prepare');
+        $subscription->setAttributes([
+            'user_id' => 1,
+            'price' => $numericValue,
+            'currency' => Yii::$app->getModule('payment')->currency,
+            'period' => 30,
+            'description' => 'This is description flow from module wiki'
+        ]);
+        $subscription->save();
+        return $this->redirect(Url::toRoute(['/payment/payment/subscription-express-create', 'price' => $numericValue, 'modelId' => $subscription->id]));
+```
