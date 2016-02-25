@@ -7,7 +7,7 @@ period       | int               | 30         | Period of days when money will b
 description  | string            | null       | As default it will be set as price and period in payment page  
 ```
 
-METHOD 1:
+Easiest way to create monthly subscription is just send there price:
 
 ```
 use yii\helpers\Url;
@@ -17,3 +17,4 @@ $numericValue = 15;
 $numericValue = 15.2;
 return $this->redirect(Url::toRoute(['/payment/payment/subscription-express-create', 'price' => $numericValue]));
 ```
+
