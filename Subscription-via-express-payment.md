@@ -18,3 +18,4 @@ $numericValue = 15.2;
 return $this->redirect(Url::toRoute(['/payment/payment/subscription-express-create', 'price' => $numericValue]));
 ```
 
+More secured way is create model previously and redirect to `/payment/payment/subscription-express-create`
