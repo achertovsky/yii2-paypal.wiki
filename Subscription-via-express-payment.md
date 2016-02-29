@@ -41,3 +41,5 @@ $subscription->setAttributes([
 $subscription->save();
 return $this->redirect(Url::toRoute(['/payment/payment/subscription-express-create', 'price' => $numericValue, 'modelId' => $subscription->id]));
 ```
+
+also not forgot add this action to cron `payment/console/subscriptions` to check your latest subscription status
